@@ -37,10 +37,10 @@
   "sundayService": {
     "heading": "Sunday Eucharist Service",
     "priestImage": "/images/uploads/Supply%20Priest%20Images/RevBarbaraCooke.jpg",
-    "date": "November 29, 2026",
+    "date": "December 6, 2026",
     "time": "10:00 AM",
     "location": "Church of the Epiphany",
-    "sundayName": "The First Sunday of Advent",
+    "sundayName": "The Second Sunday of Advent",
     "priestName": "Reverend Barbara Cooke",
     "priestBio": "Reverend Barbara Cooke\nAfter many years in parish ministry, the Rev. Barbara Cooke retired from full-time service in 2016.\nSince then, she has continued serving congregations through supply work, offering a faithful presence and steady support to churches in times of transition. Known for her thoughtful preaching, warm pastoral care, and deeply reflective sermons, Reverend Cooke often leaves parishioners continuing in conversation about her message long after the service has ended.\nShe and her husband live in Greensboro and have three adult children and seven grandchildren.  \n\n",
     "buttons": [
@@ -52,13 +52,13 @@
       },
       {
         "label": "Order of Service",
-        "url": "/images/uploads/Rev.-OoS-First-Sunday-of-Advent-November-29-2026.pdf",
+        "url": "/images/uploads/OoS-Second-Sunday-of-Advent-December-6-2026.pdf",
         "style": "standard",
         "newWindow": true
       },
       {
         "label": "Music",
-        "url": "/images/uploads/Music-for-Sunday-November-29.pdf",
+        "url": "/images/uploads/Music-for-Sunday-Dec-6.pdf",
         "style": "standard",
         "newWindow": true
       }
